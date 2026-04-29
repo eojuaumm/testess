@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "nome": "João Victor",
+    "email": "eojuaumm@gmail.com",
+    "senha": "senhafoda",
+    "fusoHorario": "America/Brejinho"
+  },
+  {
+    "id": 2,
+    "nome": "Maria Clara",
+    "email": "mariaclaracs08@gmail.com",
+    "senha": "clareza123",
+    "fusoHorario": "America/Bezerros"
+  },
+  {
+    "id": 3,
+    "nome": "Cauan Bezerra",
+    "email": "devcauanbezerra@gmail.com",
+    "senha": "hdoisooyoutuber",
+    "fusoHorario": "America/XiqueXique"
+  },
+  {
+    "id": 4,
+    "nome": "Linaldo Vinicius",
+    "email": "linasapelas@gmail.com",
+    "senha": "linasgostosoheheheheh",
+    "fusoHorario": "America/Caruaru"
+  }
+]
